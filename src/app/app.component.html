@@ -1,0 +1,330 @@
+<div class="dashboard-container">
+  <!-- Header -->
+  <header class="header">
+    <div class="header-left">
+      <div class="logo">
+        <svg width="40" height="40" viewBox="0 0 40 40">
+          <rect width="40" height="40" rx="8" fill="#0066cc"/>
+          <path d="M10 15 L15 10 L20 15 L25 10 L30 15" stroke="white" stroke-width="2" fill="none"/>
+          <path d="M10 25 L15 20 L20 25 L25 20 L30 25" stroke="white" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="header-title">
+        <h1>Sistema Timelapse de Monitoramento - Painel Administrador</h1>
+      </div>
+    </div>
+    <div class="header-right">
+      <span class="app-name">SensorTech App - Dashboard AI Video Analytics</span>
+    </div>
+                    
+                    <script>
+                        // Atualiza preview a cada 10 segundos
+                        setInterval(() => {
+                            document.getElementById('preview').src = 'http://localhost:3000/snapshot?t=' + new Date().getTime();
+                        }, 10000);
+                    </script>
+  </header>
+
+  <div class="main-content">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <button class="sidebar-btn active" title="Início">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Configurações">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Buscar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Usuário">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Vídeo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Estatísticas">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Notificações">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Play">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </button>
+      <button class="sidebar-btn" title="Ajuda">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+        </svg>
+      </button>
+    </aside>
+
+    <!-- Content Area -->
+    <div class="content-area">
+      <!-- Camera Selection -->
+      <div class="camera-section">
+        <label class="section-label">Escolha a câmera:</label>
+        <select class="camera-select" (change)="onCameraChange($event)">
+          <option>Selecione a câmera</option>
+          <option *ngFor="let cam of cameras">{{ cam }}</option>
+        </select>
+      </div>
+
+      <!-- Main Grid -->
+      <div class="grid-container">
+        <!-- Left Column: Camera Feed + Comparison -->
+        <div class="left-column">
+          <!-- Camera Feed -->
+          <div class="camera-feed">
+            <!-- <img src="https://picsum.photos/600/400?random=1" alt="Camera feed"> -->
+            <html>
+            <head>
+                <title>RTSP Snapshot Server</title>
+                <style>
+                    body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+                    .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+                    h1 { color: #2c3e50; }
+                    .endpoint { background: #ecf0f1; padding: 10px; margin: 10px 0; border-radius: 4px; }
+                    img { max-width: 100%; border: 2px solid #3498db; border-radius: 8px; margin-top: 20px; }
+                </style>
+            </head>
+            <body>
+                <div class="container">
+                    <img src="http://localhost:3000/snapshot" id="preview">
+                </div>
+            </body>
+            </html>
+            <div class="feed-overlay">
+              <span class="feed-label">Snapshot a cada 10 segundos</span>
+            </div>
+          </div>
+
+          <!-- Comparison Section -->
+          <div class="comparison-section">
+            <h3>Comparativo Antes e Depois</h3>
+            <div class="comparison-controls">
+              <div class="date-input">
+                <input type="date" [(ngModel)]="config.startDate">
+                <input type="time" value="00:00">
+              </div>
+              <div class="date-input">
+                <input type="date" [(ngModel)]="config.endDate">
+                <input type="time" value="00:00">
+              </div>
+              <button class="btn-primary" (click)="onLoadComparison()">
+                <span>Carregar Comparativo</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M8 5v6M5 8h6" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </button>
+            </div>
+            <!-- <div class="comparison-images">
+              <img src="https://picsum.photos/300/200?random=2" alt="Antes">
+              <img src="https://picsum.photos/300/200?random=3" alt="Depois">
+            </div> -->
+
+            <div class="container">
+              <div class="row">
+                  <div class="col">
+                    <div id="twenty20-1" class="twenty20" style="width: 100% !important; clear: both;">
+                      <div class="twentytwenty-wrapper twentytwenty-horizontal">
+                        <div class="twentytwenty-container twenty20-1" style="height: 355px;">
+                          <img fetchpriority="high" width="677" height="355" decoding="async" src="https://sensoreng.com.br/wp-content/webp-express/webp-images/uploads/2025/06/depois-fotor-20250603204918.jpg.webp" alt="Before image" class="twentytwenty-before" style="clip: rect(0px, 369.865px, 742px, 0px);">
+                          <img width="677" height="355" decoding="async" src="https://sensoreng.com.br/wp-content/webp-express/webp-images/uploads/2025/06/antes-fotor-20250603204857.jpg.webp" alt="After image" class="twentytwenty-after" style="clip: rect(0px, 690px, 742px, 369.865px);">
+                          <div class="twentytwenty-overlay">
+                            <div class="twentytwenty-before-label">Inicio Obras</div>
+                            <div class="twentytwenty-after-label">Conclusão Obra</div>
+                          </div>
+                          <div class="twentytwenty-handle" style="left: 369.865px;">
+                            <span class="twentytwenty-left-arrow"></span>
+                            <span class="twentytwenty-right-arrow"></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+            </div>
+            
+            <button class="btn-share" (click)="onShareComparison()">
+              <span>Compartilhar Antes e Depois</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                <path d="M8 5v6M5 8h6" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Details, Config, Generator, Mosaic -->
+        <div class="right-column">
+          <div class="grid-container">
+            <div class="left-column">
+              <!-- Camera Details -->
+              <div class="details-card">
+                <h3>Detalhes da Câmera</h3>
+                <div class="detail-item">
+                  <label>Nome Câmera / Número</label>
+                  <p>{{ selectedCamera.name }}</p>
+                </div>
+                <div class="detail-item">
+                  <label>Modelo/Marca</label>
+                  <p>{{ selectedCamera.model }}</p>
+                </div>
+                <div class="detail-item">
+                  <label>Status</label>
+                  <p class="status-online">{{ selectedCamera.status }}</p>
+                </div>
+                <div class="detail-item">
+                  <label>Cidade/Estado</label>
+                  <p>{{ selectedCamera.location }}</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="right-column">
+              <!-- Configuration -->
+              <div class="config-card">
+                <h3>Configurações</h3>
+                <div class="config-item">
+                  <label>Tirar fotos a cada</label>
+                  <select [(ngModel)]="config.cameraId">
+                    <option>10, 15, 20 min</option>
+                    <option>5, 10, 15 min</option>
+                    <option>30, 45, 60 min</option>
+                  </select>
+                </div>
+                <div class="config-item">
+                  <label>Dias da Semana</label>
+                  <select [(ngModel)]="config.weekDays">
+                    <option>Segunda, Ter</option>
+                    <option>Toda Semana</option>
+                    <option>Seg a Sex</option>
+                  </select>
+                </div>
+                <div class="config-item">
+                  <label>Hora</label>
+                  <select [(ngModel)]="config.timeRange">
+                    <option>8 as 18 / 8 as 24</option>
+                    <option>6 as 18</option>
+                    <option>24 horas</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timelapse Generator -->
+          <div class="generator-card">
+            <h3>Gerador de Timelapse</h3>
+            <div class="generator-row">
+              <div class="date-group">
+                <label>Data Início:</label>
+                <input type="date" [(ngModel)]="config.timelapseStart">
+                <input type="time" [(ngModel)]="config.startTime">
+              </div>
+              <div class="date-group">
+                <label>Data Final:</label>
+                <input type="date" [(ngModel)]="config.timelapseEnd">
+                <input type="time" [(ngModel)]="config.endTime">
+              </div>
+            </div>
+            <div class="generator-row">
+              <div class="input-group">
+                <label>Nome da Timelapse:</label>
+                <input type="text" placeholder="Digite o nome">
+              </div>
+              <div class="input-group">
+                <label>Câmera:</label>
+                <select>
+                  <option>Selecione a câmera</option>
+                  <option *ngFor="let cam of cameras">{{ cam }}</option>
+                </select>
+              </div>
+            </div>
+            <div class="generator-actions">
+              <div class="fps-control">
+                <label>FPS:</label>
+                <select [(ngModel)]="config.fps">
+                  <option>30 FPS</option>
+                  <option>24 FPS</option>
+                  <option>60 FPS</option>
+                </select>
+              </div>
+              <button class="btn-generate" (click)="onGenerateTimelapse()">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M5 3l6 5-6 5V3z"/>
+                </svg>
+                Gerar Timelapse
+              </button>
+              <button class="btn-download" (click)="onDownloadTimelapse()">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M8 12l-5-5h3V3h4v4h3l-5 5z"/>
+                </svg>
+                Baixar Timelapse
+              </button>
+            </div>
+          </div>
+
+          <!-- Image Mosaic -->
+          <div class="mosaic-card">
+            <div class="mosaic-header">
+              <h3>Mosaico de Imagens</h3>
+              <div class="date-range">
+                <label>Data Início:</label>
+                <input type="date" [(ngModel)]="config.timelapseStart">
+                <label>Data Final:</label>
+                <input type="date" [(ngModel)]="config.timelapseEnd">
+              </div>
+            </div>
+            <div class="mosaic-pagination">
+              <button class="page-btn">←</button>
+              <span class="page-numbers">
+                <button class="page-num active">1</button>
+                <button class="page-num">2</button>
+                <button class="page-num">3</button>
+                <button class="page-num">4</button>
+                <button class="page-num">5</button>
+                <span>...</span>
+                <button class="page-num">10</button>
+              </span>
+              <button class="page-btn">→</button>
+            </div>
+            <div class="mosaic-grid">
+              <div class="mosaic-item" *ngFor="let img of mosaicImages; let i = index">
+                <img [src]="img + i" alt="Timelapse frame">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <svg width="30" height="30" viewBox="0 0 30 30">
+        <rect width="30" height="30" rx="6" fill="#0066cc"/>
+        <path d="M8 12 L11 9 L15 12 L19 9 L22 12" stroke="white" stroke-width="1.5" fill="none"/>
+        <path d="M8 20 L11 17 L15 20 L19 17 L22 20" stroke="white" stroke-width="1.5" fill="none"/>
+      </svg>
+      <span>SensorEng</span>
+    </div>
+  </footer>
+</div>
